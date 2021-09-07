@@ -1,0 +1,9 @@
+- https://adwinronaldross.com/
+- https://alessandropomponio.me/
+- https://www.yogagardenoregon.com/
+- https://www.bryture.com/
+- https://www.olenaspektor.com/
+- https://ahunamedia.com/
+- https://www.coramsoftware.com/
+- https://www.ncksanota.com/
+- https://pinkit.us/
