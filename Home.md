@@ -1,1 +1,1 @@
-(https://github.com/themefisher/kross-hugo/wiki/Popular-sites-powered-by-Kross-Hugo)
+[Popular sites powered by Meghna Hugo](https://github.com/themefisher/kross-hugo/wiki/Popular-sites-powered-by-Kross-Hugo)
