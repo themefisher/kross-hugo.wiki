@@ -1,1 +1,1 @@
-Welcome to the kross-hugo wiki!
+(https://github.com/themefisher/kross-hugo/wiki/Popular-sites-powered-by-Kross-Hugo)
